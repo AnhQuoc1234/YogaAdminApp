@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "882658171158",
+    "project_id": "universalyoga-f0323",
+    "storage_bucket": "universalyoga-f0323.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:882658171158:android:a734206cc76a6696e19837",
+        "android_client_info": {
+          "package_name": "com.example.universalyoga"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxPO7MLahlrjSURDzh1dBqjO2qfI1_SNw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

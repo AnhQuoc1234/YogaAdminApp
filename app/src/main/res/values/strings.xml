@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Universal Yoga</string>
+    <string-array name="ClassType">
+        <item>Flow Yoga</item>
+        <item>Aerial Yoga</item>
+        <item>Family Yoga</item>
+        <item>Power Yoga</item>
+        <item>Yin Yoga</item>
+        <item>Hatha Yoga</item>
+    </string-array>
+</resources>
